@@ -5,7 +5,8 @@
   "kind": "arcade",
   "line": "A night rescue by helicopter, and the crank is the lever that makes it climb and sink.",
   "text": "Pirates hold castaways on a chain of small islands. Bomb a stockade open, set down softly beside them, and fly them home to the lighthouse, eight at a time. Let go of the crank and the copter hovers.",
-  "crank": "The crank is the lever that lifts the helicopter."
+  "crank": "The crank is the lever that lifts the helicopter.",
+  "youtube": "vO_OhdE-rh8"
  },
  {
   "slug": "krankamp",
@@ -13,7 +14,8 @@
   "kind": "puzzle",
   "line": "Tents and Trees at night. The crank swings each tent round its tree.",
   "text": "Every tree wants one tent beside it, and two tents may never touch. The numbers say how many tents stand in each row and column. When everything fits, the lanterns come on.",
-  "crank": "The crank swings each tent round its tree."
+  "crank": "The crank swings each tent round its tree.",
+  "youtube": "zrx6mLRaL8Q"
  },
  {
   "slug": "crankourier",
@@ -21,7 +23,8 @@
   "kind": "arcade",
   "line": "A paper round before sunrise. The crank is your pedals.",
   "text": "Turn it faster to ride faster, turn it backwards to brake. Throw the papers up at the mailboxes, dodge dogs, bins and cars, and be done before the sun comes up. Miss a customer and they cancel.",
-  "crank": "The crank is your bicycle pedals."
+  "crank": "The crank is your bicycle pedals.",
+  "youtube": "ihcPh7sE89I"
  },
  {
   "slug": "crankronos",
@@ -29,7 +32,8 @@
   "kind": "arcade",
   "line": "Dogfights in five eras, from 1910 to 2001. Wherever the crank points, the plane follows.",
   "text": "A quarter turn of the crank is a quarter turn of the plane. Every kill fills the gauge, a full gauge brings the flagship, and when it falls the year rolls over: new enemies, a new sky and a new plane.",
-  "crank": "The crank steers the plane."
+  "crank": "The crank steers the plane.",
+  "youtube": "3gME_tgc6kA"
  },
  {
   "slug": "krankline",
@@ -37,7 +41,8 @@
   "kind": "puzzle",
   "line": "A skyscraper puzzle where the crank works the crane and raises each tower floor by floor.",
   "text": "Every row and column needs one tower of each height. The numbers at the edge say how many towers you can see from there, and tall ones hide the short ones behind them.",
-  "crank": "The crank works the tower crane."
+  "crank": "The crank works the tower crane.",
+  "youtube": "Y8ibuao6rdI"
  },
  {
   "slug": "kranknight",
@@ -54,7 +59,8 @@
   "kind": "arcade",
   "line": "A moon rover on a road full of holes. The crank sets its speed, and the speed decides how far it jumps.",
   "text": "Wide craters want full speed, a rock just behind one wants you slow. Moth drones bomb new craters into the road ahead. A dotted arc shows where a jump would land right now.",
-  "crank": "The crank sets the speed of the moon rover."
+  "crank": "The crank sets the speed of the moon rover.",
+  "youtube": "chzFNZzX79c"
  },
  {
   "slug": "krankbridge",
@@ -71,7 +77,8 @@
   "kind": "puzzle",
   "line": "Star Battle under the night sky. The crank slides one star into every row.",
   "text": "One star in every row, every column and every region, and no two may touch. When the last one is in place, the stars join into a constellation with a name of its own.",
-  "crank": "The crank slides a star along its row."
+  "crank": "The crank slides a star along its row.",
+  "youtube": "-32IZARm-HY"
  },
  {
   "slug": "kranklight",
@@ -79,7 +86,8 @@
   "kind": "puzzle",
   "line": "Light Up (Akari) as a sleeping town. The crank wheels each street lamp into place.",
   "text": "Every street has to be lit, but no two lamps may shine on each other. The numbers on the houses say how many lamps stand next door. Each step of a lamp plays its own note.",
-  "crank": "The crank wheels the street lamps into place."
+  "crank": "The crank wheels the street lamps into place.",
+  "youtube": "b1TmdN-a-oY"
  },
  {
   "slug": "crankest",
@@ -87,7 +95,8 @@
   "kind": "arcade",
   "line": "A tube shooter played on the rim of a wireframe well. The crank runs you around it.",
   "text": "Creatures climb the walls towards you. One flick of the crank moves you one lane. Clear the well and you ride down through it, past the spikes you left standing. There are sixteen wells.",
-  "crank": "The crank runs you round the rim of the well."
+  "crank": "The crank runs you round the rim of the well.",
+  "youtube": "wXgG6tD9IuA"
  },
  {
   "slug": "crankuro",
@@ -95,7 +104,8 @@
   "kind": "puzzle",
   "line": "Kakuro with a book on a crank: flip through every set of digits that still makes the sum.",
   "text": "Every run of white cells adds up to its clue, with no digit twice. Press B for the combination book and turn the crank through its cards. Nine short lessons teach the solving techniques.",
-  "crank": "The crank flips through the book of sums."
+  "crank": "The crank flips through the book of sums.",
+  "youtube": "hzMY5LcG2bs"
  },
  {
   "slug": "crankattack",
@@ -103,7 +113,8 @@
   "kind": "arcade",
   "line": "Demons warp in, weave, split and rain bombs. You have one cannon, and the crank flies it.",
   "text": "One full turn of the crank takes the ship across the whole screen. Hit three divers in a row without a miss and the single cannon turns into rapid fire, until you die. Every ten waves end with two motherships.",
-  "crank": "The crank slides the cannon across the screen."
+  "crank": "The crank slides the cannon across the screen.",
+  "youtube": "AqeCiwyn7oM"
  },
  {
   "slug": "cranklown",
@@ -111,7 +122,8 @@
   "kind": "arcade",
   "line": "Two clowns, one seesaw, three rows of balloons. The crank slides the seesaw.",
   "text": "Catch the falling clown on the raised end and his partner flies. The further out you catch him, the higher the partner goes, and only a catch on the very tip reaches the top row.",
-  "crank": "The crank moves the seesaw."
+  "crank": "The crank moves the seesaw.",
+  "youtube": "NVftACSsJzs"
  },
  {
   "slug": "cranklander",
@@ -119,7 +131,8 @@
   "kind": "arcade",
   "line": "Land on the Moon with a crank: it turns the lander, A fires the engine, and the fuel runs out.",
   "text": "Sixteen missions with ridges, craters, high shelves and deep basins. Speed and angle are always on screen, and every landing is scored for bronze, silver or gold.",
-  "crank": "The crank tilts the lander."
+  "crank": "The crank tilts the lander.",
+  "youtube": "WvpUX3uMQUc"
  },
  {
   "slug": "crankommand",
@@ -127,7 +140,8 @@
   "kind": "arcade",
   "line": "Six cities, one turret, and the crank aims it.",
   "text": "Missiles rain down. Your interceptors explode exactly where you aimed when you fired, so you have to lead the target. From wave 4 the missiles split on the way down.",
-  "crank": "The crank aims the turret."
+  "crank": "The crank aims the turret.",
+  "youtube": "aOHi2xj4pCo"
  },
  {
   "slug": "cranken",
@@ -135,7 +149,8 @@
   "kind": "puzzle",
   "line": "A KenKen puzzle with the digits on a crank: seven grid sizes, from a quick 3x3 to a long 9x9.",
   "text": "Turn the crank to dial in a number. Every row and column holds each digit once, and every cage has to reach its target. Each puzzle is generated new and has exactly one solution.",
-  "crank": "The crank dials in the digits."
+  "crank": "The crank dials in the digits.",
+  "youtube": "rSDxKjTvzgo"
  },
  {
   "slug": "crankoids",
@@ -143,6 +158,7 @@
   "kind": "arcade",
   "line": "Rocks from all sides, and the crank turns your ship.",
   "text": "Thrust with A, shoot with B, steer with the crank. Large rocks break into smaller, faster ones, and every wave brings more of them.",
-  "crank": "The crank turns the ship."
+  "crank": "The crank turns the ship.",
+  "youtube": "GiK0zeV3lHw"
  }
 ]
