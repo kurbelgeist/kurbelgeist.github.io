@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kurbelgeist.github.io/sitemap.xml

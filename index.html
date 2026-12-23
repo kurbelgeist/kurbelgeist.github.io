@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>kurbelgeist: crank games for Playdate</title>
+<meta name="description" content="18 black-and-white games for the Playdate handheld, each one built around its crank. Arcade games and logic puzzles.">
+<link rel="canonical" href="https://kurbelgeist.github.io/">
+<meta property="og:title" content="kurbelgeist: crank games for Playdate">
+<meta property="og:description" content="18 black-and-white games for the Playdate handheld, each one built around its crank. Arcade games and logic puzzles.">
+<meta property="og:image" content="https://kurbelgeist.github.io/img/share.png">
+<meta property="og:url" content="https://kurbelgeist.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" href="fonts/Jersey10-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><a class="mark" href="./"><img src="img/ghost-s.png" alt="" width="42" height="38">kurbelgeist</a>
+<nav><a href="index.html#games">Games</a><a href="https://kurbelgeist.itch.io">itch.io</a><a href="https://www.youtube.com/@kurbelgeist">YouTube</a><a href="https://github.com/kurbelgeist">GitHub</a></nav></header>
+<main>
+<section class="hero dark">
+<canvas id="paths" aria-hidden="true"></canvas>
+<div class="wrap">
+<div class="say"><h1>The ghost in the&nbsp;crank</h1>
+<p>18 black-and-white games for Playdate, the little yellow handheld with a crank. In every one of them, the crank does a different job.</p>
+<p class="go"><a class="btn" href="https://kurbelgeist.itch.io">Get the games</a><a class="btn line" href="#games">Look around</a></p></div>
+<div class="play">
+<div class="console"><div class="lcd"><video id="screen" muted loop playsinline width="400" height="240" poster="clip/krankbridge.png" aria-label="Short clip of the game"></video></div>
+<div class="pad" aria-hidden="true"><i class="dpad"></i><i class="ab"></i><i class="ab"></i></div></div>
+<div class="crank" id="crank" role="slider" tabindex="0" aria-label="Crank: choose a game" aria-valuemin="1" aria-valuemax="18" aria-valuenow="1" aria-valuetext="KranKbridge"><i id="arm"></i></div>
+<p class="now"><a id="name" href="games/krankbridge.html">KranKbridge</a><span id="job">The crank winds planks from island to island.</span></p>
+</div>
+</div>
+</section>
+<section class="wrap games" id="games">
+<div class="row"><h2>Games</h2><div class="pick" role="group" aria-label="Show"><button aria-pressed="true" data-k="all">All 18</button><button aria-pressed="false" data-k="arcade">Arcade 11</button><button aria-pressed="false" data-k="puzzle">Puzzles 7</button></div></div>
+<ul class="grid" id="grid">
+<li data-kind="puzzle"><a href="games/krankbridge.html"><img src="img/krankbridge.png" alt="" width="630" height="500" loading="lazy">
+<h3>KranKbridge</h3><p>Bridges (Hashi) on a night sea. The crank winds the planks across the water.</p></a></li>
+<li data-kind="arcade"><a href="games/kranknight.html"><img src="img/kranknight.png" alt="" width="630" height="500" loading="lazy">
+<h3>KranKnight</h3><p>Knights on giant eagles over a dark lake. The crank beats the wings, and the higher lance wins.</p></a></li>
+<li data-kind="arcade"><a href="games/crankopter.html"><img src="img/crankopter.png" alt="" width="630" height="500" loading="lazy">
+<h3>CranKopter</h3><p>A night rescue by helicopter, and the crank is the lever that makes it climb and sink.</p></a></li>
+<li data-kind="puzzle"><a href="games/krankline.html"><img src="img/krankline.png" alt="" width="630" height="500" loading="lazy">
+<h3>KranKline</h3><p>A skyscraper puzzle where the crank works the crane and raises each tower floor by floor.</p></a></li>
+<li data-kind="arcade"><a href="games/crankourier.html"><img src="img/crankourier.png" alt="" width="630" height="500" loading="lazy">
+<h3>CranKourier</h3><p>A paper round before sunrise. The crank is your pedals.</p></a></li>
+<li data-kind="puzzle"><a href="games/krankstar.html"><img src="img/krankstar.png" alt="" width="630" height="500" loading="lazy">
+<h3>KranKstar</h3><p>Star Battle under the night sky. The crank slides one star into every row.</p></a></li>
+<li data-kind="arcade"><a href="games/crankronos.html"><img src="img/crankronos.png" alt="" width="630" height="500" loading="lazy">
+<h3>CranKronos</h3><p>Dogfights in five eras, from 1910 to 2001. Wherever the crank points, the plane follows.</p></a></li>
+<li data-kind="puzzle"><a href="games/krankamp.html"><img src="img/krankamp.png" alt="" width="630" height="500" loading="lazy">
+<h3>KranKamp</h3><p>Tents and Trees at night. The crank swings each tent round its tree.</p></a></li>
+<li data-kind="arcade"><a href="games/crankrater.html"><img src="img/crankrater.png" alt="" width="630" height="500" loading="lazy">
+<h3>CranKrater</h3><p>A moon rover on a road full of holes. The crank sets its speed, and the speed decides how far it jumps.</p></a></li>
+<li data-kind="puzzle"><a href="games/kranklight.html"><img src="img/kranklight.png" alt="" width="630" height="500" loading="lazy">
+<h3>KranKlight</h3><p>Light Up (Akari) as a sleeping town. The crank wheels each street lamp into place.</p></a></li>
+<li data-kind="arcade"><a href="games/crankest.html"><img src="img/crankest.png" alt="" width="630" height="500" loading="lazy">
+<h3>CranKest</h3><p>A tube shooter played on the rim of a wireframe well. The crank runs you around it.</p></a></li>
+<li data-kind="puzzle"><a href="games/crankuro.html"><img src="img/crankuro.png" alt="" width="630" height="500" loading="lazy">
+<h3>CranKuro</h3><p>Kakuro with a book on a crank: flip through every set of digits that still makes the sum.</p></a></li>
+<li data-kind="arcade"><a href="games/crankattack.html"><img src="img/crankattack.png" alt="" width="630" height="500" loading="lazy">
+<h3>CrankAttack</h3><p>Demons warp in, weave, split and rain bombs. You have one cannon, and the crank flies it.</p></a></li>
+<li data-kind="arcade"><a href="games/cranklown.html"><img src="img/cranklown.png" alt="" width="630" height="500" loading="lazy">
+<h3>CranKlown</h3><p>Two clowns, one seesaw, three rows of balloons. The crank slides the seesaw.</p></a></li>
+<li data-kind="arcade"><a href="games/cranklander.html"><img src="img/cranklander.png" alt="" width="630" height="500" loading="lazy">
+<h3>CrankLander</h3><p>Land on the Moon with a crank: it turns the lander, A fires the engine, and the fuel runs out.</p></a></li>
+<li data-kind="arcade"><a href="games/crankommand.html"><img src="img/crankommand.png" alt="" width="630" height="500" loading="lazy">
+<h3>CranKommand</h3><p>Six cities, one turret, and the crank aims it.</p></a></li>
+<li data-kind="puzzle"><a href="games/cranken.html"><img src="img/cranken.png" alt="" width="630" height="500" loading="lazy">
+<h3>CranKen</h3><p>A KenKen puzzle with the digits on a crank: seven grid sizes, from a quick 3x3 to a long 9x9.</p></a></li>
+<li data-kind="arcade"><a href="games/crankoids.html"><img src="img/crankoids.png" alt="" width="630" height="500" loading="lazy">
+<h3>Crankoids</h3><p>Rocks from all sides, and the crank turns your ship.</p></a></li>
+</ul>
+</section>
+<section class="dark key"><img src="img/key.png" alt="The ghost turns a big crank. Winding paths carry a helicopter, a knight on an eagle, a moon rover and other figures from the games." width="1600" height="534" loading="lazy"></section>
+<section class="wrap how">
+<h2>Onto your Playdate in three steps</h2>
+<ol><li><b>Download</b> Get the game from its itch.io page. It comes as a .pdx.zip file; leave it zipped.</li>
+<li><b>Sideload</b>Sign in at <a href="https://play.date/account/sideload/">play.date/account/sideload</a> and drop the file there.</li>
+<li><b>Install</b> On the device, open Settings, then Games. Fold out the crank and play.</li></ol>
+</section>
+</main>
+<script>const GAMES=[["krankbridge", "KranKbridge", "The crank winds planks from island to island."], ["kranknight", "KranKnight", "The crank beats your eagle\u2019s wings."], ["crankopter", "CranKopter", "The crank is the lever that lifts the helicopter."], ["krankline", "KranKline", "The crank works the tower crane."], ["crankourier", "CranKourier", "The crank is your bicycle pedals."], ["krankstar", "KranKstar", "The crank slides a star along its row."], ["crankronos", "CranKronos", "The crank steers the plane."], ["krankamp", "KranKamp", "The crank swings each tent round its tree."], ["crankrater", "CranKrater", "The crank sets the speed of the moon rover."], ["kranklight", "KranKlight", "The crank wheels the street lamps into place."], ["crankest", "CranKest", "The crank runs you round the rim of the well."], ["crankuro", "CranKuro", "The crank flips through the book of sums."], ["crankattack", "CrankAttack", "The crank slides the cannon across the screen."], ["cranklown", "CranKlown", "The crank moves the seesaw."], ["cranklander", "CrankLander", "The crank tilts the lander."], ["crankommand", "CranKommand", "The crank aims the turret."], ["cranken", "CranKen", "The crank dials in the digits."], ["crankoids", "Crankoids", "The crank turns the ship."]]</script>
+<script src="site.js"></script>
+<footer class="dark"><div class="fade" aria-hidden="true"></div><div class="wrap foot">
+<p class="big">kurbelgeist</p>
+<p>German for the ghost in the crank.<br>Games by <a href="https://kaikunze.de">Kai Kunze</a>.</p>
+<nav aria-label="Elsewhere"><a href="https://kurbelgeist.itch.io">All games on itch.io</a><a href="https://www.youtube.com/@kurbelgeist">Videos on YouTube</a><a href="https://github.com/kurbelgeist">Code on GitHub</a></nav>
+<p class="small">Playdate is made by Panic. This is an independent site.</p>
+</div></footer>
+</body>
+</html>
