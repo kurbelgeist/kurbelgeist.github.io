@@ -43,7 +43,7 @@ function show(n) {
 function turn(by) {
   const a = Math.floor((ang + 40) / STEP); ang += by; phase += by / 60;
   const b = Math.floor((ang + 40) / STEP);
-  if (b !== a) show(at + b - a);
+  if (b !== a) { show(at + b - a); $('hint').style.visibility = 'hidden' }
   if (!queued) { queued = true; requestAnimationFrame(() => { queued = false; arm.style.transform = `rotate(${ang}deg)`; if (im) draw() }) }
 }
 const angle = e => { const r = crank.getBoundingClientRect(); return Math.atan2(e.clientY - r.top - r.height / 2, e.clientX - r.left - r.width / 2) * 180 / Math.PI };

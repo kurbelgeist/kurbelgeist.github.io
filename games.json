@@ -1,60 +1,11 @@
 [
  {
-  "slug": "krankbridge",
-  "name": "KranKbridge",
-  "kind": "puzzle",
-  "line": "Bridges (Hashi) on a night sea. The crank winds the planks across the water.",
-  "text": "The number on an island says how many bridges end on it. Bridges run straight, never cross, and in the end you can walk from every island to every other.",
-  "crank": "The crank winds planks from island to island.",
-  "youtube": "GrjCU2tgaTA"
- },
- {
-  "slug": "kranknight",
-  "name": "KranKnight",
-  "kind": "arcade",
-  "line": "Knights on giant eagles over a dark lake. The crank beats the wings, and the higher lance wins.",
-  "text": "Turn to climb, stop to sink. A rider you knock out of the saddle drops an egg: catch it, or a tougher rider climbs out. Fly too low and something in the lake notices.",
-  "crank": "The crank beats your eagle’s wings."
- },
- {
   "slug": "crankopter",
   "name": "CranKopter",
   "kind": "arcade",
   "line": "A night rescue by helicopter, and the crank is the lever that makes it climb and sink.",
   "text": "Pirates hold castaways on a chain of small islands. Bomb a stockade open, set down softly beside them, and fly them home to the lighthouse, eight at a time. Let go of the crank and the copter hovers.",
   "crank": "The crank is the lever that lifts the helicopter."
- },
- {
-  "slug": "krankline",
-  "name": "KranKline",
-  "kind": "puzzle",
-  "line": "A skyscraper puzzle where the crank works the crane and raises each tower floor by floor.",
-  "text": "Every row and column needs one tower of each height. The numbers at the edge say how many towers you can see from there, and tall ones hide the short ones behind them.",
-  "crank": "The crank works the tower crane."
- },
- {
-  "slug": "crankourier",
-  "name": "CranKourier",
-  "kind": "arcade",
-  "line": "A paper round before sunrise. The crank is your pedals.",
-  "text": "Turn it faster to ride faster, turn it backwards to brake. Throw the papers up at the mailboxes, dodge dogs, bins and cars, and be done before the sun comes up. Miss a customer and they cancel.",
-  "crank": "The crank is your bicycle pedals."
- },
- {
-  "slug": "krankstar",
-  "name": "KranKstar",
-  "kind": "puzzle",
-  "line": "Star Battle under the night sky. The crank slides one star into every row.",
-  "text": "One star in every row, every column and every region, and no two may touch. When the last one is in place, the stars join into a constellation with a name of its own.",
-  "crank": "The crank slides a star along its row."
- },
- {
-  "slug": "crankronos",
-  "name": "CranKronos",
-  "kind": "arcade",
-  "line": "Dogfights in five eras, from 1910 to 2001. Wherever the crank points, the plane follows.",
-  "text": "A quarter turn of the crank is a quarter turn of the plane. Every kill fills the gauge, a full gauge brings the flagship, and when it falls the year rolls over: new enemies, a new sky and a new plane.",
-  "crank": "The crank steers the plane."
  },
  {
   "slug": "krankamp",
@@ -65,12 +16,61 @@
   "crank": "The crank swings each tent round its tree."
  },
  {
+  "slug": "crankourier",
+  "name": "CranKourier",
+  "kind": "arcade",
+  "line": "A paper round before sunrise. The crank is your pedals.",
+  "text": "Turn it faster to ride faster, turn it backwards to brake. Throw the papers up at the mailboxes, dodge dogs, bins and cars, and be done before the sun comes up. Miss a customer and they cancel.",
+  "crank": "The crank is your bicycle pedals."
+ },
+ {
+  "slug": "crankronos",
+  "name": "CranKronos",
+  "kind": "arcade",
+  "line": "Dogfights in five eras, from 1910 to 2001. Wherever the crank points, the plane follows.",
+  "text": "A quarter turn of the crank is a quarter turn of the plane. Every kill fills the gauge, a full gauge brings the flagship, and when it falls the year rolls over: new enemies, a new sky and a new plane.",
+  "crank": "The crank steers the plane."
+ },
+ {
+  "slug": "krankline",
+  "name": "KranKline",
+  "kind": "puzzle",
+  "line": "A skyscraper puzzle where the crank works the crane and raises each tower floor by floor.",
+  "text": "Every row and column needs one tower of each height. The numbers at the edge say how many towers you can see from there, and tall ones hide the short ones behind them.",
+  "crank": "The crank works the tower crane."
+ },
+ {
+  "slug": "kranknight",
+  "name": "KranKnight",
+  "kind": "arcade",
+  "line": "Knights on giant eagles over a dark lake. The crank beats the wings, and the higher lance wins.",
+  "text": "Turn to climb, stop to sink. A rider you knock out of the saddle drops an egg: catch it, or a tougher rider climbs out. Fly too low and something in the lake notices.",
+  "crank": "The crank beats your eagle’s wings."
+ },
+ {
   "slug": "crankrater",
   "name": "CranKrater",
   "kind": "arcade",
   "line": "A moon rover on a road full of holes. The crank sets its speed, and the speed decides how far it jumps.",
   "text": "Wide craters want full speed, a rock just behind one wants you slow. Moth drones bomb new craters into the road ahead. A dotted arc shows where a jump would land right now.",
   "crank": "The crank sets the speed of the moon rover."
+ },
+ {
+  "slug": "krankbridge",
+  "name": "KranKbridge",
+  "kind": "puzzle",
+  "line": "Bridges (Hashi) on a night sea. The crank winds the planks across the water.",
+  "text": "The number on an island says how many bridges end on it. Bridges run straight, never cross, and in the end you can walk from every island to every other.",
+  "crank": "The crank winds planks from island to island.",
+  "youtube": "GrjCU2tgaTA"
+ },
+ {
+  "slug": "krankstar",
+  "name": "KranKstar",
+  "kind": "puzzle",
+  "line": "Star Battle under the night sky. The crank slides one star into every row.",
+  "text": "One star in every row, every column and every region, and no two may touch. When the last one is in place, the stars join into a constellation with a name of its own.",
+  "crank": "The crank slides a star along its row."
  },
  {
   "slug": "kranklight",

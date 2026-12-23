@@ -68,7 +68,7 @@ page += f'''<main>
 <div class="play">
 <div class="console"><div class="lcd"><video id="screen" muted loop playsinline width="400" height="240" poster="clip/{G[0]['slug']}.png" aria-label="Short clip of the game"></video></div>
 <div class="pad" aria-hidden="true"><i class="dpad"></i><i class="ab"></i><i class="ab"></i></div></div>
-<div class="crank" id="crank" role="slider" tabindex="0" aria-label="Crank: choose a game" aria-valuemin="1" aria-valuemax="{len(G)}" aria-valuenow="1" aria-valuetext="{e(G[0]['name'])}"><i id="arm"></i></div>
+<div class="turn"><div class="crank" id="crank" role="slider" tabindex="0" aria-label="Crank: choose a game" aria-valuemin="1" aria-valuemax="{len(G)}" aria-valuenow="1" aria-valuetext="{e(G[0]['name'])}"><i id="arm"></i></div><b id="hint">Turn me</b></div>
 <p class="now"><a id="name" href="games/{G[0]['slug']}.html">{e(G[0]['name'])}</a><span id="job">{e(G[0]['crank'])}</span></p>
 </div>
 </div>
@@ -83,7 +83,7 @@ page += f'''<main>
 <section class="wrap how">
 <h2>Onto your Playdate in three steps</h2>
 <ol><li><b>Download</b> Get the game from its itch.io page. It comes as a .pdx.zip file; leave it zipped.</li>
-<li><b>Sideload</b>Sign in at <a href="https://play.date/account/sideload/">play.date/account/sideload</a> and drop the file there.</li>
+<li><b>Sideload</b> Sign in at <a href="https://play.date/account/sideload/">play.date/account/sideload</a> and drop the file there.</li>
 <li><b>Install</b> On the device, open Settings, then Games. Fold out the crank and play.</li></ol>
 </section>
 </main>
@@ -109,6 +109,12 @@ for i, g in enumerate(G):
 <script>if(matchMedia('(prefers-reduced-motion:reduce)').matches)document.querySelector('video').pause()</script>
 '''
     open(f'games/{s}.html', 'w').write(p + foot('../'))
+
+lost = head('Not found: kurbelgeist', 'This page does not exist.', '/', 'img/share.png', '404.html').replace('<link rel="canonical"', '<meta name="robots" content="noindex">\n<link rel="canonical"')
+lost += '''<main class="one"><section class="dark"><div class="wrap lost"><h1>Nobody here</h1><p>Not even the ghost. This page does not exist, or it has moved.</p>
+<p class="go"><a class="btn" href="/index.html#games">See all games</a></p></div></section></main>
+'''
+open('404.html', 'w').write(lost + foot('/'))
 
 urls = [''] + [f"games/{g['slug']}.html" for g in G]
 open('sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{SITE}/{u}</loc></url>\n' for u in urls) + '</urlset>\n')
