@@ -47,17 +47,19 @@ function turn(by) {
   if (!queued) { queued = true; requestAnimationFrame(() => { queued = false; arm.style.transform = `rotate(${ang}deg)`; if (im) draw() }) }
 }
 const angle = e => { const r = crank.getBoundingClientRect(); return Math.atan2(e.clientY - r.top - r.height / 2, e.clientX - r.left - r.width / 2) * 180 / Math.PI };
-crank.onpointerdown = e => { crank.setPointerCapture(e.pointerId); last = angle(e) };
-crank.onpointermove = e => { if (last === null) return; const a = angle(e); let d = a - last; d -= 360 * Math.round(d / 360); last = a; turn(d) };
-crank.onpointerup = crank.onpointercancel = () => { last = null };
+// a press that does not travel is a tap: one game on. Past 6 px it is a drag and the arm follows
+let from = null, dragged = false;
+crank.onpointerdown = e => { crank.setPointerCapture(e.pointerId); last = angle(e); from = [e.clientX, e.clientY]; dragged = false };
+crank.onpointermove = e => {
+  if (last === null) return;
+  const a = angle(e);
+  if (!dragged) { if (Math.hypot(e.clientX - from[0], e.clientY - from[1]) < 6) return; dragged = true; last = a; return }
+  let d = a - last; d -= 360 * Math.round(d / 360); last = a; turn(d);
+};
+crank.onpointerup = () => { if (last !== null && !dragged) spin(1); last = null };
+crank.onpointercancel = () => { last = null };
 function spin(dir) { if (still) return turn(STEP * dir); let n = 0; const go = () => { turn(STEP / 10 * dir); if (++n < 10) requestAnimationFrame(go) }; go() }
 crank.onkeydown = e => { const d = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1 }[e.key]; if (d) { e.preventDefault(); spin(d) } };
 arm.style.transform = `rotate(${ang}deg)`; show(0);
 
-// all, arcade, puzzles
-const picks = [...document.querySelectorAll('.pick button')];
-for (const b of picks) b.onclick = () => {
-  for (const o of picks) o.setAttribute('aria-pressed', o === b);
-  for (const li of $('grid').children) li.hidden = b.dataset.k !== 'all' && li.dataset.kind !== b.dataset.k;
-};
 }
