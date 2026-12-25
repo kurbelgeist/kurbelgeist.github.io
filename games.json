@@ -163,7 +163,7 @@
   "slug": "cranken",
   "name": "CranKen",
   "kind": "puzzle",
-  "line": "A KenKen puzzle with the digits on a crank: seven grid sizes, from a quick 3x3 to a long 9x9.",
+  "line": "A cage arithmetic puzzle with the digits on a crank: seven grid sizes, from a quick 3x3 to a long 9x9.",
   "text": "Turn the crank to dial in a number. Every row and column holds each digit once, and every cage has to reach its target. Each puzzle is generated new and has exactly one solution.",
   "crank": "The crank dials in the digits.",
   "youtube": "rSDxKjTvzgo",
